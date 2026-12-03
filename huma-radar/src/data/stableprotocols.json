@@ -1,4 +1,4 @@
-{"source":"defillama","generatedAt":"2026-12-03T11:25:10.147Z","protocols":{"huma":{"id":"huma","name":"Huma","ticker":"PST","kind":"protocol","venue":"huma-finance-v2 · TVL only","url":"https://defillama.com/protocol/huma-finance-v2?events=false&fees=false","history":[
+{"source":"defillama","generatedAt":"2026-12-03T12:01:23.287Z","protocols":{"huma":{"id":"huma","name":"Huma","ticker":"PST","kind":"protocol","venue":"huma-finance-v2 · TVL only","url":"https://defillama.com/protocol/huma-finance-v2?events=false&fees=false","history":[
 {"date":"2026-05-27","tvl":167592451,"apy":null},
 {"date":"2026-05-28","tvl":166723651,"apy":null},
 {"date":"2026-05-29","tvl":164461029,"apy":null},
@@ -1389,7 +1389,7 @@
 {"date":"2026-11-30","tvl":1124810146,"apy":5.0597,"parts":{"syrupUSDC":602828217,"syrupUSDT":237973362,"syrupUSDG":284008567}},
 {"date":"2026-12-01","tvl":1123718391,"apy":5.0685,"parts":{"syrupUSDC":602740907,"syrupUSDT":237887833,"syrupUSDG":283089651}},
 {"date":"2026-12-02","tvl":1130459647,"apy":5.0658,"parts":{"syrupUSDC":603447883,"syrupUSDT":237398135,"syrupUSDG":289613629}},
-{"date":"2026-12-03","tvl":1131756792,"apy":5.0766,"parts":{"syrupUSDC":602971221,"syrupUSDT":236934131,"syrupUSDG":291851440}}]},"ondo":{"id":"ondo","name":"Ondo","ticker":"USDY","kind":"protocol","venue":"ondo-yield-assets · median of 9 pools","url":"https://defillama.com/protocol/ondo-yield-assets?fees=false&medianApy=true","history":[
+{"date":"2026-12-03","tvl":1131961521,"apy":5.0766,"parts":{"syrupUSDC":603081643,"syrupUSDT":236981016,"syrupUSDG":291898862}}]},"ondo":{"id":"ondo","name":"Ondo","ticker":"USDY","kind":"protocol","venue":"ondo-yield-assets · median of 9 pools","url":"https://defillama.com/protocol/ondo-yield-assets?fees=false&medianApy=true","history":[
 {"date":"2026-01-28","tvl":null,"apy":3.7},
 {"date":"2026-01-29","tvl":null,"apy":3.7},
 {"date":"2026-01-30","tvl":null,"apy":3.7},
