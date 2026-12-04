@@ -1,4 +1,4 @@
-{"source":"defillama","generatedAt":"2026-12-03T12:01:23.287Z","protocols":{"huma":{"id":"huma","name":"Huma","ticker":"PST","kind":"protocol","venue":"huma-finance-v2 · TVL only","url":"https://defillama.com/protocol/huma-finance-v2?events=false&fees=false","history":[
+{"source":"defillama","generatedAt":"2026-12-04T12:01:43.010Z","protocols":{"huma":{"id":"huma","name":"Huma","ticker":"PST","kind":"protocol","venue":"huma-finance-v2 · TVL only","url":"https://defillama.com/protocol/huma-finance-v2?events=false&fees=false","history":[
 {"date":"2026-05-27","tvl":167592451,"apy":null},
 {"date":"2026-05-28","tvl":166723651,"apy":null},
 {"date":"2026-05-29","tvl":164461029,"apy":null},
@@ -189,8 +189,8 @@
 {"date":"2026-11-30","tvl":347368583,"apy":null},
 {"date":"2026-12-01","tvl":354895394,"apy":null},
 {"date":"2026-12-02","tvl":403234358,"apy":null},
-{"date":"2026-12-03","tvl":406986937,"apy":null}]},"sky":{"id":"sky","name":"Sky","ticker":"sUSDS","kind":"pool","venue":"sky-lending · Ethereum","url":"https://defillama.com/yields/pool/d8c4eff5-c8a9-46fc-a888-057c4c668e72","history":[
-{"date":"2025-10-30","tvl":3457991736,"apy":4.5},
+{"date":"2026-12-03","tvl":406467215,"apy":null},
+{"date":"2026-12-04","tvl":395537081,"apy":null}]},"sky":{"id":"sky","name":"Sky","ticker":"sUSDS","kind":"pool","venue":"sky-lending · Ethereum","url":"https://defillama.com/yields/pool/d8c4eff5-c8a9-46fc-a888-057c4c668e72","history":[
 {"date":"2025-10-31","tvl":3428360079,"apy":4.5},
 {"date":"2025-11-01","tvl":3527540133,"apy":4.5},
 {"date":"2025-11-02","tvl":3524975961,"apy":4.5},
@@ -589,8 +589,8 @@
 {"date":"2026-11-30","tvl":1855946535,"apy":3.8},
 {"date":"2026-12-01","tvl":2544599522,"apy":3.8},
 {"date":"2026-12-02","tvl":2524255552,"apy":3.8},
-{"date":"2026-12-03","tvl":2523890808,"apy":3.8}]},"aave":{"id":"aave","name":"Aave","ticker":"USDC","kind":"pool","venue":"aave-v3 · Ethereum","url":"https://defillama.com/yields/pool/aa70268e-4b52-42bf-a116-608b370f9501","history":[
-{"date":"2025-10-30","tvl":1078570627,"apy":3.6832},
+{"date":"2026-12-03","tvl":2496956729,"apy":3.8},
+{"date":"2026-12-04","tvl":2538562153,"apy":3.8}]},"aave":{"id":"aave","name":"Aave","ticker":"USDC","kind":"pool","venue":"aave-v3 · Ethereum","url":"https://defillama.com/yields/pool/aa70268e-4b52-42bf-a116-608b370f9501","history":[
 {"date":"2025-10-31","tvl":1175067333,"apy":3.5739},
 {"date":"2025-11-01","tvl":943461340,"apy":3.9298},
 {"date":"2025-11-02","tvl":918833970,"apy":3.9676},
@@ -989,8 +989,8 @@
 {"date":"2026-11-30","tvl":891596999,"apy":2.993},
 {"date":"2026-12-01","tvl":374248227,"apy":3.783},
 {"date":"2026-12-02","tvl":447112728,"apy":3.6421},
-{"date":"2026-12-03","tvl":422053256,"apy":3.6733}]},"maple":{"id":"maple","name":"Maple","ticker":"syrupUSD","kind":"mcaps","venue":"syrupUSDC + syrupUSDT + syrupUSDG · market cap","url":"https://defillama.com/rwa/platform/maple","history":[
-{"date":"2025-10-30","tvl":2734091932,"apy":7.0104,"parts":{"syrupUSDC":1337660831,"syrupUSDT":1396431101,"syrupUSDG":0}},
+{"date":"2026-12-03","tvl":471483718,"apy":3.5553},
+{"date":"2026-12-04","tvl":496700589,"apy":3.5053}]},"maple":{"id":"maple","name":"Maple","ticker":"syrupUSD","kind":"mcaps","venue":"syrupUSDC + syrupUSDT + syrupUSDG · market cap","url":"https://defillama.com/rwa/platform/maple","history":[
 {"date":"2025-10-31","tvl":2727756692,"apy":6.977,"parts":{"syrupUSDC":1340895623,"syrupUSDT":1386861069,"syrupUSDG":0}},
 {"date":"2025-11-01","tvl":2718849116,"apy":6.9883,"parts":{"syrupUSDC":1333502080,"syrupUSDT":1385347036,"syrupUSDG":0}},
 {"date":"2025-11-02","tvl":2708773303,"apy":6.9569,"parts":{"syrupUSDC":1324493921,"syrupUSDT":1384279382,"syrupUSDG":0}},
@@ -1389,7 +1389,8 @@
 {"date":"2026-11-30","tvl":1124810146,"apy":5.0597,"parts":{"syrupUSDC":602828217,"syrupUSDT":237973362,"syrupUSDG":284008567}},
 {"date":"2026-12-01","tvl":1123718391,"apy":5.0685,"parts":{"syrupUSDC":602740907,"syrupUSDT":237887833,"syrupUSDG":283089651}},
 {"date":"2026-12-02","tvl":1130459647,"apy":5.0658,"parts":{"syrupUSDC":603447883,"syrupUSDT":237398135,"syrupUSDG":289613629}},
-{"date":"2026-12-03","tvl":1131961521,"apy":5.0766,"parts":{"syrupUSDC":603081643,"syrupUSDT":236981016,"syrupUSDG":291898862}}]},"ondo":{"id":"ondo","name":"Ondo","ticker":"USDY","kind":"protocol","venue":"ondo-yield-assets · median of 9 pools","url":"https://defillama.com/protocol/ondo-yield-assets?fees=false&medianApy=true","history":[
+{"date":"2026-12-03","tvl":1131961521,"apy":5.0766,"parts":{"syrupUSDC":603081643,"syrupUSDT":236981016,"syrupUSDG":291898862}},
+{"date":"2026-12-04","tvl":1089438007,"apy":5.0937,"parts":{"syrupUSDC":593815148,"syrupUSDT":217676771,"syrupUSDG":277946088}}]},"ondo":{"id":"ondo","name":"Ondo","ticker":"USDY","kind":"protocol","venue":"ondo-yield-assets · median of 9 pools","url":"https://defillama.com/protocol/ondo-yield-assets?fees=false&medianApy=true","history":[
 {"date":"2026-01-28","tvl":null,"apy":3.7},
 {"date":"2026-01-29","tvl":null,"apy":3.7},
 {"date":"2026-01-30","tvl":null,"apy":3.7},
@@ -1699,8 +1700,8 @@
 {"date":"2026-11-30","tvl":null,"apy":3.75},
 {"date":"2026-12-01","tvl":null,"apy":3.75},
 {"date":"2026-12-02","tvl":null,"apy":3.76},
-{"date":"2026-12-03","tvl":null,"apy":3.76}]},"ethena":{"id":"ethena","name":"Ethena","ticker":"USDe","kind":"protocol","venue":"ethena-usde · median of 1 pool","url":"https://defillama.com/protocol/ethena-usde?fees=false&medianApy=true","history":[
-{"date":"2025-10-30","tvl":9647666960,"apy":4.4776},
+{"date":"2026-12-03","tvl":null,"apy":3.76},
+{"date":"2026-12-04","tvl":null,"apy":3.76}]},"ethena":{"id":"ethena","name":"Ethena","ticker":"USDe","kind":"protocol","venue":"ethena-usde · median of 1 pool","url":"https://defillama.com/protocol/ethena-usde?fees=false&medianApy=true","history":[
 {"date":"2025-10-31","tvl":9532259832,"apy":5.2176},
 {"date":"2025-11-01","tvl":9362231706,"apy":5.225},
 {"date":"2025-11-02","tvl":9284061578,"apy":5.2211},
@@ -2099,8 +2100,8 @@
 {"date":"2026-11-30","tvl":4931180222,"apy":5.0739},
 {"date":"2026-12-01","tvl":4872300866,"apy":5.127},
 {"date":"2026-12-02","tvl":4844101016,"apy":5.1693},
-{"date":"2026-12-03","tvl":4789929102,"apy":5.2247}]},"spark":{"id":"spark","name":"Spark","ticker":"spUSDS","kind":"pool","venue":"sparklend · Ethereum","url":"https://defillama.com/yields/pool/0ed981dc-b49d-426d-ade5-6014728b1ef9","history":[
-{"date":"2025-10-30","tvl":54039760,"apy":3.3796},
+{"date":"2026-12-03","tvl":4822075439,"apy":5.3363},
+{"date":"2026-12-04","tvl":4710938103,"apy":5.0854}]},"spark":{"id":"spark","name":"Spark","ticker":"spUSDS","kind":"pool","venue":"sparklend · Ethereum","url":"https://defillama.com/yields/pool/0ed981dc-b49d-426d-ade5-6014728b1ef9","history":[
 {"date":"2025-10-31","tvl":4043922,"apy":16.8687},
 {"date":"2025-11-01","tvl":135695604,"apy":3.3794},
 {"date":"2025-11-02","tvl":136213318,"apy":3.3812},
@@ -2499,7 +2500,8 @@
 {"date":"2026-11-30","tvl":127251131,"apy":3.4421},
 {"date":"2026-12-01","tvl":125086980,"apy":3.4421},
 {"date":"2026-12-02","tvl":124760229,"apy":3.4421},
-{"date":"2026-12-03","tvl":126358758,"apy":3.4419}]},"hastra":{"id":"hastra","name":"Hastra","ticker":"PRIME","kind":"protocol","venue":"hastra · median of 2 pools","url":"https://defillama.com/protocol/hastra?fees=false&medianApy=true","history":[
+{"date":"2026-12-03","tvl":138290979,"apy":3.4421},
+{"date":"2026-12-04","tvl":138286823,"apy":3.4423}]},"hastra":{"id":"hastra","name":"Hastra","ticker":"PRIME","kind":"protocol","venue":"hastra · median of 2 pools","url":"https://defillama.com/protocol/hastra?fees=false&medianApy=true","history":[
 {"date":"2026-04-02","tvl":null,"apy":7.4046},
 {"date":"2026-04-03","tvl":null,"apy":7.6639},
 {"date":"2026-04-04","tvl":null,"apy":7.6635},
@@ -2745,7 +2747,8 @@
 {"date":"2026-11-30","tvl":null,"apy":7.8468},
 {"date":"2026-12-01","tvl":null,"apy":7.6045},
 {"date":"2026-12-02","tvl":null,"apy":7.3524},
-{"date":"2026-12-03","tvl":null,"apy":7.2162}]},"onre":{"id":"onre","name":"OnRe","ticker":"ONYC","kind":"pool","venue":"onre · Solana","url":"https://defillama.com/yields/pool/7083d6a5-e3cb-4eeb-8204-f1b735e4ecbb","history":[
+{"date":"2026-12-03","tvl":null,"apy":7.1217},
+{"date":"2026-12-04","tvl":null,"apy":7.0378}]},"onre":{"id":"onre","name":"OnRe","ticker":"ONYC","kind":"pool","venue":"onre · Solana","url":"https://defillama.com/yields/pool/7083d6a5-e3cb-4eeb-8204-f1b735e4ecbb","history":[
 {"date":"2026-04-03","tvl":131801112,"apy":10.207},
 {"date":"2026-04-04","tvl":131977480,"apy":10.2042},
 {"date":"2026-04-05","tvl":132214793,"apy":10.2013},
@@ -2990,7 +2993,8 @@
 {"date":"2026-11-30","tvl":263392877,"apy":11.02},
 {"date":"2026-12-01","tvl":263491606,"apy":11.02},
 {"date":"2026-12-02","tvl":266673707,"apy":11.02},
-{"date":"2026-12-03","tvl":264834910,"apy":11.02}]},"reusd":{"id":"reusd","name":"Re","ticker":"reUSD","kind":"pool","venue":"re · Ethereum","url":"https://defillama.com/yields/pool/1c312830-ee96-40c9-b55f-b0f209ca6ebd","history":[
+{"date":"2026-12-03","tvl":261950549,"apy":11.02},
+{"date":"2026-12-04","tvl":261145239,"apy":11.02}]},"reusd":{"id":"reusd","name":"Re","ticker":"reUSD","kind":"pool","venue":"re · Ethereum","url":"https://defillama.com/yields/pool/1c312830-ee96-40c9-b55f-b0f209ca6ebd","history":[
 {"date":"2026-04-02","tvl":185550666,"apy":0},
 {"date":"2026-04-03","tvl":186133196,"apy":6.0754},
 {"date":"2026-04-04","tvl":185578545,"apy":6.0754},
@@ -3236,7 +3240,8 @@
 {"date":"2026-11-30","tvl":314510046,"apy":6.8183},
 {"date":"2026-12-01","tvl":313259251,"apy":6.8065},
 {"date":"2026-12-02","tvl":312909864,"apy":6.8012},
-{"date":"2026-12-03","tvl":308738647,"apy":6.8024}]},"reusde":{"id":"reusde","name":"Re","ticker":"reUSDe","kind":"pool","venue":"re · Ethereum","url":"https://defillama.com/yields/pool/145810df-dc01-43e7-8033-e0aa5dceb767","history":[
+{"date":"2026-12-03","tvl":308142621,"apy":6.8024},
+{"date":"2026-12-04","tvl":305804251,"apy":6.8098}]},"reusde":{"id":"reusde","name":"Re","ticker":"reUSDe","kind":"pool","venue":"re · Ethereum","url":"https://defillama.com/yields/pool/145810df-dc01-43e7-8033-e0aa5dceb767","history":[
 {"date":"2026-04-02","tvl":16575722,"apy":0},
 {"date":"2026-04-03","tvl":16621140,"apy":12.0003},
 {"date":"2026-04-04","tvl":16653951,"apy":12.0003},
@@ -3482,7 +3487,8 @@
 {"date":"2026-11-30","tvl":29751049,"apy":11.8401},
 {"date":"2026-12-01","tvl":29760706,"apy":11.844},
 {"date":"2026-12-02","tvl":29770391,"apy":11.8516},
-{"date":"2026-12-03","tvl":29780087,"apy":11.8605}]},"usd3":{"id":"usd3","name":"3Jane","ticker":"USD3","kind":"pool","venue":"3jane-lending · Ethereum","url":"https://defillama.com/yields/pool/f8cd444e-d99f-4132-b234-fd3482bf8806","history":[
+{"date":"2026-12-03","tvl":29780087,"apy":11.8605},
+{"date":"2026-12-04","tvl":29789792,"apy":11.87}]},"usd3":{"id":"usd3","name":"3Jane","ticker":"USD3","kind":"pool","venue":"3jane-lending · Ethereum","url":"https://defillama.com/yields/pool/f8cd444e-d99f-4132-b234-fd3482bf8806","history":[
 {"date":"2026-02-25","tvl":17588676,"apy":0},
 {"date":"2026-02-26","tvl":17492213,"apy":0},
 {"date":"2026-02-27","tvl":16369189,"apy":0},
@@ -3764,7 +3770,8 @@
 {"date":"2026-11-30","tvl":102680525,"apy":7.3361},
 {"date":"2026-12-01","tvl":100684039,"apy":7.2174},
 {"date":"2026-12-02","tvl":102218504,"apy":7.0567},
-{"date":"2026-12-03","tvl":103097071,"apy":6.7944}]},"susd3":{"id":"susd3","name":"3Jane","ticker":"sUSD3","kind":"pool","venue":"3jane-lending · Ethereum","url":"https://defillama.com/yields/pool/a99bb965-ebaa-4d98-9ed2-fa18de52c605","history":[
+{"date":"2026-12-03","tvl":103913469,"apy":6.6352},
+{"date":"2026-12-04","tvl":102822795,"apy":6.6625}]},"susd3":{"id":"susd3","name":"3Jane","ticker":"sUSD3","kind":"pool","venue":"3jane-lending · Ethereum","url":"https://defillama.com/yields/pool/a99bb965-ebaa-4d98-9ed2-fa18de52c605","history":[
 {"date":"2026-02-25","tvl":7744705,"apy":17.003},
 {"date":"2026-02-26","tvl":7822480,"apy":16.36},
 {"date":"2026-02-27","tvl":7925535,"apy":15.7098},
@@ -4046,8 +4053,8 @@
 {"date":"2026-11-30","tvl":7500985,"apy":16.7836},
 {"date":"2026-12-01","tvl":7498897,"apy":16.4908},
 {"date":"2026-12-02","tvl":7498183,"apy":16.0942},
-{"date":"2026-12-03","tvl":7498915,"apy":15.4782}]},"cap":{"id":"cap","name":"Cap","ticker":"stcUSD","kind":"protocol","venue":"cap · median of 1 pool","url":"https://defillama.com/protocol/cap?fees=false&medianApy=true","history":[
-{"date":"2025-10-30","tvl":334813209,"apy":4.9938},
+{"date":"2026-12-03","tvl":7499154,"apy":15.1031},
+{"date":"2026-12-04","tvl":7497753,"apy":15.1741}]},"cap":{"id":"cap","name":"Cap","ticker":"stcUSD","kind":"protocol","venue":"cap · median of 1 pool","url":"https://defillama.com/protocol/cap?fees=false&medianApy=true","history":[
 {"date":"2025-10-31","tvl":331882768,"apy":8.7806},
 {"date":"2025-11-01","tvl":331149991,"apy":8.8375},
 {"date":"2025-11-02","tvl":331260772,"apy":9.0335},
@@ -4446,8 +4453,8 @@
 {"date":"2026-11-30","tvl":137729145,"apy":6.3995},
 {"date":"2026-12-01","tvl":134647393,"apy":5.446},
 {"date":"2026-12-02","tvl":135526545,"apy":6.4928},
-{"date":"2026-12-03","tvl":123510121,"apy":6.8105}]},"avant":{"id":"avant","name":"Avant","ticker":"savUSD","kind":"protocol","venue":"avant-avusd · median of 1 pool","url":"https://defillama.com/protocol/avant-avusd?fees=false&medianApy=true","history":[
-{"date":"2025-10-30","tvl":129720503,"apy":null},
+{"date":"2026-12-03","tvl":133959526,"apy":7.0571},
+{"date":"2026-12-04","tvl":120970241,"apy":6.5358}]},"avant":{"id":"avant","name":"Avant","ticker":"savUSD","kind":"protocol","venue":"avant-avusd · median of 1 pool","url":"https://defillama.com/protocol/avant-avusd?fees=false&medianApy=true","history":[
 {"date":"2025-10-31","tvl":128170678,"apy":null},
 {"date":"2025-11-01","tvl":127986385,"apy":null},
 {"date":"2025-11-02","tvl":128252595,"apy":null},
@@ -4846,7 +4853,8 @@
 {"date":"2026-11-30","tvl":87489929,"apy":8.1148},
 {"date":"2026-12-01","tvl":85784765,"apy":8.1901},
 {"date":"2026-12-02","tvl":85339105,"apy":8.2602},
-{"date":"2026-12-03","tvl":83183345,"apy":8.345}]},"valos":{"id":"valos","name":"Valos","ticker":"vUSD","kind":"pool","venue":"accountable · Monad","url":"https://defillama.com/yields/pool/4baffdfd-8015-4713-bad4-10a199b30157","history":[
+{"date":"2026-12-03","tvl":85602777,"apy":8.3451},
+{"date":"2026-12-04","tvl":82898766,"apy":8.4084}]},"valos":{"id":"valos","name":"Valos","ticker":"vUSD","kind":"pool","venue":"accountable · Monad","url":"https://defillama.com/yields/pool/4baffdfd-8015-4713-bad4-10a199b30157","history":[
 {"date":"2026-04-16","tvl":9899287,"apy":11.2831},
 {"date":"2026-04-22","tvl":3051022,"apy":10.916},
 {"date":"2026-04-23","tvl":3051022,"apy":10.8564},
@@ -5051,8 +5059,8 @@
 {"date":"2026-11-30","tvl":100552065,"apy":6.5475},
 {"date":"2026-12-01","tvl":100578540,"apy":6.5475},
 {"date":"2026-12-02","tvl":100543099,"apy":6.5475},
-{"date":"2026-12-03","tvl":100502810,"apy":6.5475}]},"fluid":{"id":"fluid","name":"Fluid","ticker":"USDC","kind":"pool","venue":"fluid-lending · Ethereum","url":"https://defillama.com/yields/pool/4438dabc-7f0c-430b-8136-2722711ae663","history":[
-{"date":"2025-10-30","tvl":267166790,"apy":6.56},
+{"date":"2026-12-03","tvl":100546032,"apy":6.5475},
+{"date":"2026-12-04","tvl":100542979,"apy":6.5475}]},"fluid":{"id":"fluid","name":"Fluid","ticker":"USDC","kind":"pool","venue":"fluid-lending · Ethereum","url":"https://defillama.com/yields/pool/4438dabc-7f0c-430b-8136-2722711ae663","history":[
 {"date":"2025-10-31","tvl":268589813,"apy":7.51},
 {"date":"2025-11-01","tvl":245660935,"apy":9.19},
 {"date":"2025-11-02","tvl":251336044,"apy":6.51},
@@ -5451,7 +5459,8 @@
 {"date":"2026-11-30","tvl":149915740,"apy":5.53},
 {"date":"2026-12-01","tvl":145620603,"apy":5.89},
 {"date":"2026-12-02","tvl":153843345,"apy":4.99},
-{"date":"2026-12-03","tvl":143734792,"apy":6.13}]},"usdai":{"id":"usdai","name":"UsdAI","ticker":"sUSDai","kind":"pool","venue":"usd-ai · Arbitrum","url":"https://defillama.com/yields/pool/712ce948-bd9e-4f4a-8916-b72c447f7578","history":[
+{"date":"2026-12-03","tvl":139479576,"apy":6.59},
+{"date":"2026-12-04","tvl":142093757,"apy":5.95}]},"usdai":{"id":"usdai","name":"UsdAI","ticker":"sUSDai","kind":"pool","venue":"usd-ai · Arbitrum","url":"https://defillama.com/yields/pool/712ce948-bd9e-4f4a-8916-b72c447f7578","history":[
 {"date":"2026-03-04","tvl":339124831,"apy":5.71},
 {"date":"2026-03-05","tvl":339391582,"apy":5.8},
 {"date":"2026-03-06","tvl":342697058,"apy":2.78},
@@ -5726,7 +5735,8 @@
 {"date":"2026-11-30","tvl":442931777,"apy":6.83},
 {"date":"2026-12-01","tvl":399038350,"apy":6.8},
 {"date":"2026-12-02","tvl":399010223,"apy":6.84},
-{"date":"2026-12-03","tvl":399098288,"apy":6.85}]},"tori":{"id":"tori","name":"Tori","ticker":"strUSD","kind":"protocol","venue":"tori-finance · median of 1 pool","url":"https://defillama.com/protocol/tori-finance?usdInflows=false&medianApy=true","history":[
+{"date":"2026-12-03","tvl":399275168,"apy":6.93},
+{"date":"2026-12-04","tvl":399213950,"apy":6.94}]},"tori":{"id":"tori","name":"Tori","ticker":"strUSD","kind":"protocol","venue":"tori-finance · median of 1 pool","url":"https://defillama.com/protocol/tori-finance?usdInflows=false&medianApy=true","history":[
 {"date":"2026-06-24","tvl":0,"apy":null},
 {"date":"2026-06-25","tvl":0,"apy":null},
 {"date":"2026-06-26","tvl":45851346,"apy":null},
@@ -5889,7 +5899,8 @@
 {"date":"2026-11-30","tvl":73350022,"apy":10.1913},
 {"date":"2026-12-01","tvl":73223322,"apy":10.1903},
 {"date":"2026-12-02","tvl":73228876,"apy":10.1881},
-{"date":"2026-12-03","tvl":73190067,"apy":10.2453}]},"yuzu":{"id":"yuzu","name":"Yuzu","ticker":"syzUSD","kind":"protocol","venue":"yuzu-money · median of 4 pools","url":"https://defillama.com/protocol/yuzu-money?fees=false&events=false&medianApy=true","history":[
+{"date":"2026-12-03","tvl":73320232,"apy":10.2726},
+{"date":"2026-12-04","tvl":72891557,"apy":10.2711}]},"yuzu":{"id":"yuzu","name":"Yuzu","ticker":"syzUSD","kind":"protocol","venue":"yuzu-money · median of 4 pools","url":"https://defillama.com/protocol/yuzu-money?fees=false&events=false&medianApy=true","history":[
 {"date":"2025-11-14","tvl":17950038,"apy":null},
 {"date":"2025-11-15","tvl":16567870,"apy":null},
 {"date":"2025-11-16","tvl":16560290,"apy":null},
@@ -6274,7 +6285,8 @@
 {"date":"2026-11-30","tvl":48954958,"apy":8.0444},
 {"date":"2026-12-01","tvl":49193322,"apy":8.0421},
 {"date":"2026-12-02","tvl":48802253,"apy":8.0857},
-{"date":"2026-12-03","tvl":47835991,"apy":8.1069}]},"ember":{"id":"ember","name":"Ember","ticker":"PPplus","kind":"pool","venue":"ember · Ethereum","url":"https://defillama.com/yields/pool/99989c4e-cf3b-5936-89fa-769f7e56cd34","history":[
+{"date":"2026-12-03","tvl":48395319,"apy":8.1227},
+{"date":"2026-12-04","tvl":44910840,"apy":8.1122}]},"ember":{"id":"ember","name":"Ember","ticker":"PPplus","kind":"pool","venue":"ember · Ethereum","url":"https://defillama.com/yields/pool/99989c4e-cf3b-5936-89fa-769f7e56cd34","history":[
 {"date":"2026-07-19","tvl":2999117,"apy":0},
 {"date":"2026-07-20","tvl":2999673,"apy":0},
 {"date":"2026-07-21","tvl":2999797,"apy":0},
@@ -6412,4 +6424,5 @@
 {"date":"2026-11-30","tvl":4128662,"apy":11.2513},
 {"date":"2026-12-01","tvl":22051264,"apy":11.8714},
 {"date":"2026-12-02","tvl":28219895,"apy":12.6943},
-{"date":"2026-12-03","tvl":29156894,"apy":12.6943}]}}}
+{"date":"2026-12-03","tvl":30294053,"apy":11.742},
+{"date":"2026-12-04","tvl":31922479,"apy":11.742}]}}}
