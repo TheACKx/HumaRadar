@@ -1,5 +1,4 @@
-{"source":"defillama-stablecoins","generatedAt":"2026-12-04T17:54:48.149Z","chains":{"all":{"id":"all","name":"All Chains","slug":"all","url":"https://defillama.com/stablecoins","history":[
-{"date":"2025-10-31","total":302334309378},
+{"source":"defillama-stablecoins","generatedAt":"2026-12-05T12:01:32.424Z","chains":{"all":{"id":"all","name":"All Chains","slug":"all","url":"https://defillama.com/stablecoins","history":[
 {"date":"2025-11-01","total":302386472402},
 {"date":"2025-11-02","total":302543705009},
 {"date":"2025-11-03","total":302266978655},
@@ -397,9 +396,9 @@
 {"date":"2026-11-30","total":282156398364},
 {"date":"2026-12-01","total":281524251834},
 {"date":"2026-12-02","total":282355365703},
-{"date":"2026-12-03","total":282045784152},
-{"date":"2026-12-04","total":281276297770}]},"ethereum":{"id":"ethereum","name":"Ethereum","slug":"Ethereum","url":"https://defillama.com/stablecoins/ethereum","history":[
-{"date":"2025-10-31","total":157931012847},
+{"date":"2026-12-03","total":282045530649},
+{"date":"2026-12-04","total":281257049278},
+{"date":"2026-12-05","total":280596358033}]},"ethereum":{"id":"ethereum","name":"Ethereum","slug":"Ethereum","url":"https://defillama.com/stablecoins/ethereum","history":[
 {"date":"2025-11-01","total":159466460791},
 {"date":"2025-11-02","total":159678985459},
 {"date":"2025-11-03","total":159446972440},
@@ -798,8 +797,8 @@
 {"date":"2026-12-01","total":128516511519},
 {"date":"2026-12-02","total":129172042330},
 {"date":"2026-12-03","total":128904929328},
-{"date":"2026-12-04","total":129028957781}]},"solana":{"id":"solana","name":"Solana","slug":"Solana","url":"https://defillama.com/stablecoins/solana","history":[
-{"date":"2025-10-31","total":14983461702},
+{"date":"2026-12-04","total":129008866498},
+{"date":"2026-12-05","total":128856124816}]},"solana":{"id":"solana","name":"Solana","slug":"Solana","url":"https://defillama.com/stablecoins/solana","history":[
 {"date":"2025-11-01","total":14652501145},
 {"date":"2025-11-02","total":14661867142},
 {"date":"2025-11-03","total":14604834932},
@@ -1198,8 +1197,8 @@
 {"date":"2026-12-01","total":12833826653},
 {"date":"2026-12-02","total":12851554915},
 {"date":"2026-12-03","total":12799427238},
-{"date":"2026-12-04","total":12175137113}]},"base":{"id":"base","name":"Base","slug":"Base","url":"https://defillama.com/stablecoins/base","history":[
-{"date":"2025-10-31","total":4640629140},
+{"date":"2026-12-04","total":12173810533},
+{"date":"2026-12-05","total":12425091348}]},"base":{"id":"base","name":"Base","slug":"Base","url":"https://defillama.com/stablecoins/base","history":[
 {"date":"2025-11-01","total":4673516348},
 {"date":"2025-11-02","total":4679027656},
 {"date":"2025-11-03","total":4672233220},
@@ -1598,8 +1597,8 @@
 {"date":"2026-12-01","total":4831375912},
 {"date":"2026-12-02","total":4757704327},
 {"date":"2026-12-03","total":4741669909},
-{"date":"2026-12-04","total":4846363217}]},"xrpl":{"id":"xrpl","name":"XRPL","slug":"XRPL","url":"https://defillama.com/stablecoins/xrpl","history":[
-{"date":"2025-10-31","total":127093718},
+{"date":"2026-12-04","total":4846149233},
+{"date":"2026-12-05","total":5026302264}]},"xrpl":{"id":"xrpl","name":"XRPL","slug":"XRPL","url":"https://defillama.com/stablecoins/xrpl","history":[
 {"date":"2025-11-01","total":165545322},
 {"date":"2025-11-02","total":165597834},
 {"date":"2025-11-03","total":165552064},
@@ -1998,8 +1997,8 @@
 {"date":"2026-12-01","total":711311401},
 {"date":"2026-12-02","total":836851592},
 {"date":"2026-12-03","total":875535780},
-{"date":"2026-12-04","total":806034075}]},"plasma":{"id":"plasma","name":"Plasma","slug":"Plasma","url":"https://defillama.com/stablecoins/plasma","history":[
-{"date":"2025-10-31","total":4715864287},
+{"date":"2026-12-04","total":806150443},
+{"date":"2026-12-05","total":807000475}]},"plasma":{"id":"plasma","name":"Plasma","slug":"Plasma","url":"https://defillama.com/stablecoins/plasma","history":[
 {"date":"2025-11-01","total":3640431732},
 {"date":"2025-11-02","total":3563339493},
 {"date":"2025-11-03","total":3626709829},
@@ -2398,7 +2397,8 @@
 {"date":"2026-12-01","total":1061191133},
 {"date":"2026-12-02","total":1048052123},
 {"date":"2026-12-03","total":1044806474},
-{"date":"2026-12-04","total":1041012492}]},"robinhood":{"id":"robinhood","name":"Robinhood Chain","slug":"Robinhood Chain","url":"https://defillama.com/stablecoins/robinhood-chain","history":[
+{"date":"2026-12-04","total":1040900271},
+{"date":"2026-12-05","total":1032977204}]},"robinhood":{"id":"robinhood","name":"Robinhood Chain","slug":"Robinhood Chain","url":"https://defillama.com/stablecoins/robinhood-chain","history":[
 {"date":"2026-07-07","total":241284147},
 {"date":"2026-07-08","total":246778325},
 {"date":"2026-07-09","total":275825407},
@@ -2549,7 +2549,8 @@
 {"date":"2026-12-01","total":1016444698},
 {"date":"2026-12-02","total":1024736744},
 {"date":"2026-12-03","total":1019355000},
-{"date":"2026-12-04","total":992918409}]},"monad":{"id":"monad","name":"Monad","slug":"Monad","url":"https://defillama.com/stablecoins/monad","history":[
+{"date":"2026-12-04","total":992759339},
+{"date":"2026-12-05","total":978047820}]},"monad":{"id":"monad","name":"Monad","slug":"Monad","url":"https://defillama.com/stablecoins/monad","history":[
 {"date":"2025-11-22","total":2933434},
 {"date":"2025-11-23","total":12924955},
 {"date":"2025-11-24","total":16122319},
@@ -2927,8 +2928,8 @@
 {"date":"2026-12-01","total":535813709},
 {"date":"2026-12-02","total":546337049},
 {"date":"2026-12-03","total":559290274},
-{"date":"2026-12-04","total":531014915}]},"bsc":{"id":"bsc","name":"BSC","slug":"BSC","url":"https://defillama.com/stablecoins/bsc","history":[
-{"date":"2025-10-31","total":14102043482},
+{"date":"2026-12-04","total":530963548},
+{"date":"2026-12-05","total":526308491}]},"bsc":{"id":"bsc","name":"BSC","slug":"BSC","url":"https://defillama.com/stablecoins/bsc","history":[
 {"date":"2025-11-01","total":14069579814},
 {"date":"2025-11-02","total":14061737461},
 {"date":"2025-11-03","total":14064335040},
@@ -3327,7 +3328,8 @@
 {"date":"2026-12-01","total":13749272311},
 {"date":"2026-12-02","total":13744853052},
 {"date":"2026-12-03","total":13745142523},
-{"date":"2026-12-04","total":13703196544}]},"tempo":{"id":"tempo","name":"Tempo","slug":"Tempo","url":"https://defillama.com/stablecoins/tempo","history":[
+{"date":"2026-12-04","total":13703195455},
+{"date":"2026-12-05","total":13652626476}]},"tempo":{"id":"tempo","name":"Tempo","slug":"Tempo","url":"https://defillama.com/stablecoins/tempo","history":[
 {"date":"2026-04-28","total":6211592},
 {"date":"2026-04-29","total":6321328},
 {"date":"2026-04-30","total":6326530},
@@ -3548,8 +3550,8 @@
 {"date":"2026-12-01","total":817593945},
 {"date":"2026-12-02","total":1041586320},
 {"date":"2026-12-03","total":1055605822},
-{"date":"2026-12-04","total":1065006416}]},"stellar":{"id":"stellar","name":"Stellar","slug":"Stellar","url":"https://defillama.com/stablecoins/stellar","history":[
-{"date":"2025-10-31","total":245033444},
+{"date":"2026-12-04","total":1064775586},
+{"date":"2026-12-05","total":1066044621}]},"stellar":{"id":"stellar","name":"Stellar","slug":"Stellar","url":"https://defillama.com/stablecoins/stellar","history":[
 {"date":"2025-11-01","total":245390470},
 {"date":"2025-11-02","total":245856212},
 {"date":"2025-11-03","total":245811487},
@@ -3948,7 +3950,8 @@
 {"date":"2026-12-01","total":426799298},
 {"date":"2026-12-02","total":464064083},
 {"date":"2026-12-03","total":486298285},
-{"date":"2026-12-04","total":477693393}]},"arc":{"id":"arc","name":"Arc","slug":"Arc","url":"https://defillama.com/stablecoins/arc","history":[
+{"date":"2026-12-04","total":477662733},
+{"date":"2026-12-05","total":499091284}]},"arc":{"id":"arc","name":"Arc","slug":"Arc","url":"https://defillama.com/stablecoins/arc","history":[
 {"date":"2026-09-17","total":655984430},
 {"date":"2026-09-18","total":640239946},
 {"date":"2026-09-19","total":633984917},
@@ -4027,4 +4030,5 @@
 {"date":"2026-12-01","total":1771975438},
 {"date":"2026-12-02","total":1727250790},
 {"date":"2026-12-03","total":1728598588},
-{"date":"2026-12-04","total":1828173603}]}}}
+{"date":"2026-12-04","total":1828421512},
+{"date":"2026-12-05","total":1784310751}]}}}
