@@ -1,5 +1,4 @@
-{"source":"defillama-protocols","generatedAt":"2026-12-24T16:25:38.045Z","curators":{"sentora":{"id":"sentora","name":"Sentora","slug":"sentora-curator","url":"https://defillama.com/protocol/sentora-curator","history":[
-{"date":"2025-11-20","total":576705514},
+{"source":"defillama-protocols","generatedAt":"2026-12-25T12:01:35.237Z","curators":{"sentora":{"id":"sentora","name":"Sentora","slug":"sentora-curator","url":"https://defillama.com/protocol/sentora-curator","history":[
 {"date":"2025-11-21","total":579459043},
 {"date":"2025-11-22","total":581120946},
 {"date":"2025-11-23","total":580948897},
@@ -398,8 +397,8 @@
 {"date":"2026-12-21","total":2611884249},
 {"date":"2026-12-22","total":2611955928},
 {"date":"2026-12-23","total":2653851885},
-{"date":"2026-12-24","total":2672962742}]},"gauntlet":{"id":"gauntlet","name":"Gauntlet","slug":"gauntlet","url":"https://defillama.com/protocol/gauntlet","history":[
-{"date":"2025-11-20","total":1806135414},
+{"date":"2026-12-24","total":2644438769},
+{"date":"2026-12-25","total":2691002183}]},"gauntlet":{"id":"gauntlet","name":"Gauntlet","slug":"gauntlet","url":"https://defillama.com/protocol/gauntlet","history":[
 {"date":"2025-11-21","total":1589611002},
 {"date":"2025-11-22","total":1398152928},
 {"date":"2025-11-23","total":1400822253},
@@ -798,8 +797,8 @@
 {"date":"2026-12-21","total":1300030146},
 {"date":"2026-12-22","total":1292766893},
 {"date":"2026-12-23","total":1331068852},
-{"date":"2026-12-24","total":1338671205}]},"k3":{"id":"k3","name":"K3 Capital","slug":"k3-capital","url":"https://defillama.com/protocol/k3-capital","history":[
-{"date":"2025-11-20","total":1100034784},
+{"date":"2026-12-24","total":1329300988},
+{"date":"2026-12-25","total":1336388537}]},"k3":{"id":"k3","name":"K3 Capital","slug":"k3-capital","url":"https://defillama.com/protocol/k3-capital","history":[
 {"date":"2025-11-21","total":1043850366},
 {"date":"2025-11-22","total":1036783244},
 {"date":"2025-11-23","total":1036653790},
@@ -1198,7 +1197,8 @@
 {"date":"2026-12-21","total":88095972},
 {"date":"2026-12-22","total":86850633},
 {"date":"2026-12-23","total":87987860},
-{"date":"2026-12-24","total":90048310}]},"rockawayx":{"id":"rockawayx","name":"RockawayX","slug":"rockawayx","url":"https://defillama.com/protocol/rockawayx","history":[
+{"date":"2026-12-24","total":88809577},
+{"date":"2026-12-25","total":89759086}]},"rockawayx":{"id":"rockawayx","name":"RockawayX","slug":"rockawayx","url":"https://defillama.com/protocol/rockawayx","history":[
 {"date":"2026-03-26","total":44567429},
 {"date":"2026-03-27","total":44682010},
 {"date":"2026-03-28","total":52061819},
@@ -1472,8 +1472,8 @@
 {"date":"2026-12-21","total":179440677},
 {"date":"2026-12-22","total":179185661},
 {"date":"2026-12-23","total":178931558},
-{"date":"2026-12-24","total":180184915}]},"clearstar":{"id":"clearstar","name":"Clearstar","slug":"clearstar","url":"https://defillama.com/protocol/clearstar","history":[
-{"date":"2025-11-20","total":30217333},
+{"date":"2026-12-24","total":179207888},
+{"date":"2026-12-25","total":181213389}]},"clearstar":{"id":"clearstar","name":"Clearstar","slug":"clearstar","url":"https://defillama.com/protocol/clearstar","history":[
 {"date":"2025-11-21","total":32563021},
 {"date":"2025-11-22","total":32437975},
 {"date":"2025-11-23","total":36602583},
@@ -1872,7 +1872,8 @@
 {"date":"2026-12-21","total":109860435},
 {"date":"2026-12-22","total":113993206},
 {"date":"2026-12-23","total":126897028},
-{"date":"2026-12-24","total":133523968}]},"armitage":{"id":"armitage","name":"Armitage by Wintermute","slug":"armitage-by-wintermute","url":"https://defillama.com/protocol/armitage-by-wintermute","history":[
+{"date":"2026-12-24","total":131530039},
+{"date":"2026-12-25","total":135079067}]},"armitage":{"id":"armitage","name":"Armitage by Wintermute","slug":"armitage-by-wintermute","url":"https://defillama.com/protocol/armitage-by-wintermute","history":[
 {"date":"2026-05-20","total":50005674},
 {"date":"2026-05-21","total":50003637},
 {"date":"2026-05-22","total":50147327},
@@ -2091,7 +2092,8 @@
 {"date":"2026-12-21","total":66154847},
 {"date":"2026-12-22","total":67613132},
 {"date":"2026-12-23","total":66192347},
-{"date":"2026-12-24","total":65258864}]},"galaxy":{"id":"galaxy","name":"Galaxy Curation","slug":"galaxy-curation","url":"https://defillama.com/protocol/galaxy-curation","history":[
+{"date":"2026-12-24","total":66342378},
+{"date":"2026-12-25","total":66180967}]},"galaxy":{"id":"galaxy","name":"Galaxy Curation","slug":"galaxy-curation","url":"https://defillama.com/protocol/galaxy-curation","history":[
 {"date":"2026-04-07","total":428983},
 {"date":"2026-04-08","total":18427117},
 {"date":"2026-04-09","total":38435899},
@@ -2352,7 +2354,8 @@
 {"date":"2026-12-21","total":306447375},
 {"date":"2026-12-22","total":308938418},
 {"date":"2026-12-23","total":308836669},
-{"date":"2026-12-24","total":308372708}]},"bitwise":{"id":"bitwise","name":"Bitwise","slug":"bitwise","url":"https://defillama.com/protocol/bitwise","history":[
+{"date":"2026-12-24","total":308233206},
+{"date":"2026-12-25","total":308452139}]},"bitwise":{"id":"bitwise","name":"Bitwise","slug":"bitwise","url":"https://defillama.com/protocol/bitwise","history":[
 {"date":"2026-09-03","total":7699833},
 {"date":"2026-09-04","total":7702333},
 {"date":"2026-09-05","total":8414003},
@@ -2465,8 +2468,8 @@
 {"date":"2026-12-21","total":1433910},
 {"date":"2026-12-22","total":1428636},
 {"date":"2026-12-23","total":1428626},
-{"date":"2026-12-24","total":1421491}]},"steakhouse":{"id":"steakhouse","name":"Steakhouse","slug":"steakhouse-financial","url":"https://defillama.com/protocol/steakhouse-financial","history":[
-{"date":"2025-11-20","total":1258100362},
+{"date":"2026-12-24","total":1428972},
+{"date":"2026-12-25","total":1421818}]},"steakhouse":{"id":"steakhouse","name":"Steakhouse","slug":"steakhouse-financial","url":"https://defillama.com/protocol/steakhouse-financial","history":[
 {"date":"2025-11-21","total":1266107645},
 {"date":"2025-11-22","total":1268379184},
 {"date":"2025-11-23","total":1270058656},
@@ -2865,4 +2868,5 @@
 {"date":"2026-12-21","total":2225671360},
 {"date":"2026-12-22","total":2260058194},
 {"date":"2026-12-23","total":2230030936},
-{"date":"2026-12-24","total":2265266886}]}}}
+{"date":"2026-12-24","total":2272401844},
+{"date":"2026-12-25","total":2270997113}]}}}
